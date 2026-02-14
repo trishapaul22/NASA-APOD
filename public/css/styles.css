@@ -1,0 +1,37 @@
+/* Custom Space Theme */
+
+body {
+  background: linear-gradient(135deg, #757f04, #03020d, #36092e);
+  color: #abd1f7;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Card styling */
+.card {
+  background-color:( #0a141e);
+  border-radius: 16px;
+  border: none;
+}
+
+/* Title inside card */
+.card-title {
+  color: #181348;
+  font-weight: 700;
+}
+
+/* Text */
+.card-text {
+  color: #0f0538;
+  line-height: 1.6;
+}
+
+/* Accent text */
+.text-muted {
+  color: #23143e !important;
+}
+
+/* Image rounding */
+.card-img-top {
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+}
